@@ -13,7 +13,6 @@ Construo ferramentas de segurança automatizadas, scanners de rede e scripts int
 
 ## Tecnologias
 
----
 
 ## Projetos em destaque
 
